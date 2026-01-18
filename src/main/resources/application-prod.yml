@@ -1,8 +1,13 @@
+server:
+  port: ${PORT:8080}
+
 spring:
   datasource:
-    url: jdbc:mysql://localhost:3306/student_directory_db
+    url: jdbc:mysql://localhost:3306/student_directory_prod
     username: root
     password: arun@6362AR
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
   jpa:
     hibernate:
       ddl-auto: validate
